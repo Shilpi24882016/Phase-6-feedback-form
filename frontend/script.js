@@ -17,7 +17,7 @@ form.addEventListener("submit", async (event) => {
 
   try {
     // Send the form data to the Express server.
-    const response = await fetch("http://localhost:5000/api/feedback", {
+    const response = await fetch(`${process.env.BACKEND_URL}/api/feedback`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(feedbackData),
